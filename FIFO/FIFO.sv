@@ -45,14 +45,14 @@ module fifo #(parameter FIFO_DEPTH=16 , FIFO_WIDTH=8) (
         end else begin
             // Read & Write operation
             if (read_en && write_en && !empty) begin
-                for (int i = 1; i < counter; i = i+1) memory[i-1] <= memory[i];
+                for (int i = 1; i < FIFO_DEPTH; i = i+1) if (i < counter) memory[i-1] <= memory[i];
                 data_out          <= memory[0];
                 memory[counter-1] <= data_in;
             end
 
             // Read operation
             else if (read_en && !empty) begin
-                for (int i = 1; i < counter; i = i+1) memory[i-1] <= memory[i];
+                for (int i = 1; i < FIFO_DEPTH; i = i+1) if (i < counter) memory[i-1] <= memory[i];
                 data_out          <= memory[0];
                 memory[counter-1] <= 0;
                 counter           <= counter - 1;
