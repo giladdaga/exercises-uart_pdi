@@ -1,0 +1,46 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[21:58:26.222145] Configured Lic search path (25.01-s002): 5280@enicsw01
+
+Version: 25.12-s067_1, built Mon Nov 17 03:10:10 PST 2025
+Options: -no_gui 
+Date:    Sat Dec 05 21:58:26 2026
+Host:    enicsw10.local (x86_64 w/Linux 5.14.0-611.16.1.el9_7.x86_64) (18cores*36cpus*2physical cpus*Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz 25344KB) (527448036KB)
+PID:     2936703
+OS:      Rocky Linux 9.7 (Blue Onyx)
+
+Checking out license: Genus_Synthesis
+[21:58:26.011187] Periodic Lic check successful
+[21:58:26.535491] Feature usage summary:
+[21:58:26.535491] Genus_Synthesis  
+License checkout complete (0 seconds elapsed).
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (7 seconds elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (21 seconds elapsed).
+
+WARNING: This version of the tool is 383 days old.
+@genus:root: 1> genus -no_gui -f synth.tcl -log logs/genus.log
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 81s, ST: 25s, FG: 25s, CPU: 0.9%}, MEM {curr: 1.3G, peak: 1.3G, phys curr: 0.9G, phys peak: 0.9G}, SYS {load: 9.1, cpu: 36, total: 503.0G, free: 51.7G}
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 82s, ST: 25s, FG: 25s, CPU: 0.9%}, MEM {curr: 1.3G, peak: 1.3G, phys curr: 0.9G, phys peak: 0.9G}, SYS {load: 9.1, cpu: 36, total: 503.0G, free: 51.7G}
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 85s, ST: 25s, FG: 25s, CPU: 0.9%}, MEM {curr: 1.3G, peak: 1.3G, phys curr: 0.9G, phys peak: 0.9G}, SYS {load: 9.1, cpu: 36, total: 503.0G, free: 50.4G}
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 87s, ST: 25s, FG: 25s, CPU: 0.9%}, MEM {curr: 1.3G, peak: 1.3G, phys curr: 0.9G, phys peak: 0.9G}, SYS {load: 9.1, cpu: 36, total: 503.0G, free: 51.6G}
+Abnormal exit.
