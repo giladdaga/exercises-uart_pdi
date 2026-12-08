@@ -1,0 +1,54 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[22:01:01.222001] Configured Lic search path (25.01-s002): 5280@enicsw01
+
+Version: 25.12-s067_1, built Mon Nov 17 03:10:10 PST 2025
+Options: -no_gui -files synthesis/synth.tcl -log logs/genus.log 
+Date:    Sat Dec 05 22:01:02 2026
+Host:    enicsw10.local (x86_64 w/Linux 5.14.0-611.16.1.el9_7.x86_64) (18cores*36cpus*2physical cpus*Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz 25344KB) (527448036KB)
+PID:     2942651
+OS:      Rocky Linux 9.7 (Blue Onyx)
+
+Checking out license: Genus_Synthesis
+[22:01:02.020593] Periodic Lic check successful
+[22:01:02.020608] Feature usage summary:
+[22:01:02.020609] Genus_Synthesis  
+License checkout complete (0 seconds elapsed).
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (8 seconds elapsed).
+
+Loading tool scripts...Using chipware dir from user defined $CW_DIR environment variable set to /tools/cadence/DDI/25.12/GENUS251/tools.lnx86/lib/chipware
+Using chipware simulation model dir from user defined $CW_DIR_SIM environment variable set to /tools/cadence/DDI/25.12/GENUS251/tools.lnx86/lib/chipware/sim
+
+Finished loading tool scripts (20 seconds elapsed).
+
+#@ Processing -files option
+@genus:root: 1> source synthesis/synth.tcl
+#@ Begin verbose source ./synthesis/synth.tcl
+@file(synth.tcl) 1: file mkdir reports outputs logs
+@file(synth.tcl) 4: set_db init_lib_search_path {/path/to/pdk/lib}
+  Setting attribute of root '/': 'init_lib_search_path' = /path/to/pdk/lib
+@file(synth.tcl) 5: read_libs {stdcells.lib}
+Error   : File error. [FILE-100] [::legacy::set_attribute]
+        : Cannot open file 'stdcells.lib'
+        : Make sure that the file is a readable regular file and has the specified name.
+Error   : A library file does not exist. [LBR-68] [::legacy::set_attribute]
+        : File 'stdcells.lib' could not be found. File '<none>' was the last file that was successfully read in.
+        : Make sure that the library file exists or check for a typo in the file name.
+Error   : The data value for this attribute is invalid. [TUI-24] [::legacy::set_attribute]
+        : The value '  { stdcells.lib } ' cannot be set for attribute 'library'.
+        : To see the usage/description for this attribute, type '::legacy::set_attribute -h <attr_name> *' (in legacy UI mode) or 'help * <attr_name> -detail' (in CUI mode).
+#@ End verbose source ./synthesis/synth.tcl
+1
+Encountered problems processing file: synthesis/synth.tcl
+WARNING: This version of the tool is 383 days old.
+@genus:root: 2> genus -no_gui -f synthesis/synth.tcl -log synthesis/logs/genus.log
