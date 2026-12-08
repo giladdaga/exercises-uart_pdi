@@ -60,3 +60,26 @@ xrun -sv FIFO/FIFO.v serializer/serializer.sv deserializer/deserializer.sv uart_
   ```bash
   xrun -sv FIFO/FIFO.v FIFO/fifo_tb.v
   ```
+
+---
+
+## Synthesis (`Cadence Genus`)
+
+Synthesized using **Cadence Genus 25.12** (`DDI` module) targeting **TSMC 65LP** (`sc12_cln65lp_base_rvt_ss_typical_max_0p90v_125c`, 100 MHz clock).
+
+- **Scripts**: [`synthesis/synth.tcl`](synthesis/synth.tcl), [`synthesis/constraints.sdc`](synthesis/constraints.sdc)
+- **Run from repository root**:
+  ```tcsh
+  module load DDI
+  mkdir -p logs
+  genus -no_gui -f synthesis/synth.tcl -log logs/genus.log
+  ```
+
+### Summary Results (`DATA_WIDTH = 1024`, 100 MHz)
+
+| Metric | Value | Notes |
+| :--- | :--- | :--- |
+| **Worst Setup Slack** | **+10 ps (MET)** | Critical path: `u_uart_pdi_control/bit_counter_reg[3]/CK` → `dout_reg[21]/D` |
+| **Total Cell Area** | **58,861.920** | `10,907` cells (`2,488` sequential FFs, `0` latches) |
+| **Total Power** | **3.219 mW** | Vectorless (`10.73 µW` leakage, `1.977 mW` internal, `1.231 mW` switching) |
+| **Outputs** | Netlist & SDC | `uart_pdi_netlist.v`, `uart_pdi_final.sdc`, `timing.rpt`, `area.rpt`, `gates.rpt`, `power.rpt` |
