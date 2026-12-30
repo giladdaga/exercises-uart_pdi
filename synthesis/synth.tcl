@@ -1,8 +1,8 @@
 file mkdir reports outputs logs
 
 # 1. Technology library
-set_db init_lib_search_path {/tech/tsmc/65LP/dig_libs/ARM_FEONLY/arm/tsmc/cln65lp/sc12_base_rvt/r0p0/lib}
-read_libs {sc12_cln65lp_base_rvt_ss_typical_max_0p90v_125c.lib}
+set_db init_lib_search_path {/tech/tsmc/65LP/dig_libs/ARM_FEONLY/arm/tsmc/cln65lp/sc9_base_rvt/r0p0/lib}
+read_libs {sc9_cln65lp_base_rvt_ss_typical_max_1p08v_125c.lib}
 
 # 2. Read RTL (SystemVerilog)
 read_hdl -sv {
