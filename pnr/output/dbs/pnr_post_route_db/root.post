@@ -1,0 +1,67 @@
+::db::check_and_set_root_attr extract_rc_engine post_route
+::db::check_and_set_root_attr add_endcaps_boundary_tap true
+::db::check_and_set_root_attr add_endcaps_left_edge ENDCAPTIE2_A9TR
+::db::check_and_set_root_attr add_endcaps_prefix ENDCAP
+::db::check_and_set_root_attr add_endcaps_right_edge ENDCAPTIE2_A9TR
+::db::check_and_set_root_attr add_fillers_cells {FILL1_A9TR FILL2_A9TR FILL4_A9TR FILL8_A9TR FILL16_A9TR FILLCAP6_A9TR FILLCAP8_A9TR FILLCAP17_A9TR}
+::db::check_and_set_root_attr add_tieoffs_cells {{TIEHI_X1M_A9TR TIELO_X1M_A9TR}}
+::db::check_and_set_root_attr add_tieoffs_max_distance 20.0
+::db::check_and_set_root_attr add_tieoffs_max_fanout 20
+::db::check_and_set_root_attr add_tieoffs_prefix TIE
+::db::check_and_set_root_attr add_well_taps_cell FILLTIE2_A9TR
+::db::check_and_set_root_attr add_well_taps_rule 20.0
+::db::check_and_set_root_attr assign_pins_bottom_layer 2
+::db::check_and_set_root_attr assign_pins_top_layer 5
+::db::check_and_set_root_attr delaycal_enable_high_fanout true
+::db::check_and_set_root_attr delaycal_enable_ideal_seq_async_pins false
+::db::check_and_set_root_attr delaycal_eng_enablepreplacedflow false
+::db::check_and_set_root_attr delaycal_equivalent_waveform_model propagation
+::db::check_and_set_root_attr delaycal_ignore_net_load false
+::db::check_and_set_root_attr extract_qrc_n2p_accuracy_enhancement true
+::db::check_and_set_root_attr extract_rc_coupled true
+::db::check_and_set_root_attr extract_rc_coupling_cap_threshold 0.1
+::db::check_and_set_root_attr extract_rc_model_file ${::IMEX::libVar}/misc/rc_model.bin
+::db::check_and_set_root_attr extract_rc_relative_cap_threshold 1.0
+::db::check_and_set_root_attr extract_rc_total_cap_threshold 0.0
+::db::check_and_set_root_attr floorplan_default_blockage_name_prefix FP_BLK
+::db::check_and_set_root_attr floorplan_first_row_site_index 0
+::db::check_and_set_root_attr floorplan_last_row_site_index -1
+::db::check_and_set_root_attr floorplan_max_io_height false
+::db::check_and_set_root_attr ilm_keep_high_fanout_critical_insts false
+::db::check_and_set_root_attr opt_drv true
+::db::check_and_set_root_attr opt_drv_margin 0.0
+::db::check_and_set_root_attr opt_fix_fanout_load true
+::db::check_and_set_root_attr opt_hold_cells {DLY4_X4M_A9TR DLY4_X2M_A9TR DLY4_X1M_A9TR DLY2_X4M_A9TR DLY2_X2M_A9TR DLY2_X1M_A9TR DLY2_X0P5M_A9TR BUF_X16M_A9TR    BUF_X11M_A9TR    BUF_X6M_A9TR     BUF_X3M_A9TR}
+::db::check_and_set_root_attr opt_new_inst_prefix route_opt_inst_
+::db::check_and_set_root_attr opt_new_net_prefix route_opt_net_
+::db::check_and_set_root_attr opt_preserve_all_sequential false
+::db::check_and_set_root_attr opt_resize_flip_flops true
+::db::check_and_set_root_attr opt_setup_target_slack 0.0
+::db::check_and_set_root_attr opt_skew_eco_route false
+::db::check_and_set_root_attr opt_verbose true
+::db::check_and_set_root_attr opt_view_pruning_hold_target_slack_auto_flow 0
+::db::check_and_set_root_attr opt_view_pruning_hold_views_active_list { av_FUNC_FF_HiV_LoT_hold }
+::db::check_and_set_root_attr opt_view_pruning_hold_views_persistent_list { av_FUNC_FF_HiV_LoT_hold}
+::db::check_and_set_root_attr opt_view_pruning_setup_views_active_list { av_FUNC_SS_LoV_HiT_setup }
+::db::check_and_set_root_attr opt_view_pruning_setup_views_persistent_list { av_FUNC_SS_LoV_HiT_setup}
+::db::check_and_set_root_attr opt_view_pruning_tdgr_setup_views_persistent_list { av_FUNC_SS_LoV_HiT_setup}
+::db::check_and_set_root_attr route_antenna_cell_name ANTENNA2_A9TR
+::db::check_and_set_root_attr route_antenna_diode_insertion true
+::db::check_and_set_root_attr route_bottom_routing_layer 2
+::db::check_and_set_root_attr route_detail_use_lef_pin_taper_rule true
+::db::check_and_set_root_attr route_detail_use_multi_cut_via_effort medium
+::db::check_and_set_root_attr route_early_global_bottom_routing_layer 2
+::db::check_and_set_root_attr route_early_global_exp_do_not_invalidate_rc_grid false
+::db::check_and_set_root_attr route_early_global_secondary_pg false
+::db::check_and_set_root_attr route_early_global_top_routing_layer 5
+::db::check_and_set_root_attr route_extract_third_party_compatible false
+::db::check_and_set_root_attr route_global_exp_timing_driven_std_delay 26.2
+::db::check_and_set_root_attr route_global_exp_timing_driven_use_tif_timing_engine_for_import_design false
+::db::check_and_set_root_attr route_re_insert_filler_cell_list {FILL1_A9TR FILL2_A9TR FILL4_A9TR FILL8_A9TR FILL16_A9TR FILLCAP6_A9TR FILLCAP8_A9TR FILLCAP17_A9TR}
+::db::check_and_set_root_attr route_re_insert_filler_cell_list_from_file false
+::db::check_and_set_root_attr route_strict_honor_route_rule false
+::db::check_and_set_root_attr route_top_routing_layer 5
+::db::check_and_set_root_attr route_with_si_driven true
+::db::check_and_set_root_attr route_with_timing_driven true
+::db::check_and_set_root_attr route_with_via_in_pin true
+::db::check_and_set_root_attr write_def_stream_check_uncolored false
